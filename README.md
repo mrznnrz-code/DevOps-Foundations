@@ -6,7 +6,14 @@ A comprehensive learning repository covering the core concepts, tools, and pract
 
 ## 📖 Overview
 
-This repository serves as a structured guide for learning and practicing DevOps fundamentals. It covers the essential tools, methodologies, and workflows that form the backbone of modern software delivery.
+This repository provides hands-on implementations and reference configurations for core DevOps practices, including:
+
+- **CI/CD Pipeline Automation** — Building end-to-end delivery pipelines with GitHub Actions and Jenkins, covering build triggers, artifact management, automated testing gates, and deployment strategies (blue-green, canary, rolling updates).
+- **Infrastructure as Code (IaC)** — Provisioning cloud infrastructure declaratively with Terraform (state management, modules, workspaces) and automating configuration management with Ansible playbooks and roles.
+- **Containerization & Orchestration** — Writing production-grade Dockerfiles, multi-stage builds, Docker Compose service stacks, and deploying workloads on Kubernetes (Deployments, Services, Ingress, ConfigMaps, Secrets, Helm charts).
+- **Observability & Monitoring** — Instrumenting systems with Prometheus metrics, building Grafana dashboards, and aggregating logs with the ELK Stack (Elasticsearch, Logstash, Kibana).
+- **Cloud Architecture** — Working with managed services across AWS, Azure, and GCP — including compute, networking (VPCs, subnets, load balancers), IAM policies, and object storage.
+- **Scripting & Automation** — Shell scripting (Bash) and Python utilities for task automation, cron scheduling, and system administration.
 
 ## 🗂️ Topics Covered
 
